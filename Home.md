@@ -260,7 +260,9 @@ MIT License — free for personal and commercial use.
 ## Info
 
 Website: https://github.com/YATV/WBX-tools/ 
+
 Author: Taras Yanchuk
+
 Say thank you here: https://www.patreon.com/YATV
 
 ---
